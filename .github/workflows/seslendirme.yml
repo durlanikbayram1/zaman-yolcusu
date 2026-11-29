@@ -1,0 +1,25 @@
+name: Seslendirme
+on:
+  push:
+    paths: ["**/lines.json", "tools/tts.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install edge-tts==7.*
+      - name: Replikleri seslendir
+        run: |
+          for f in $(git ls-files '**/lines.json'); do python tools/tts.py "$f"; done
+      - name: Sesleri depoya kaydet
+        run: |
+          git config user.name "zaman-yolcusu-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A '**/ses/*.mp3'
+          git commit -m "Seslendirme güncellendi" || echo "değişiklik yok"
+          git push

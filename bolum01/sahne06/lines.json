@@ -1,0 +1,13 @@
+[
+  {"id": "01", "who": "KEREM", "voice": "tr-TR-AhmetNeural", "rate": "-4%", "pitch": "+0Hz", "text": "Yirmi bir Nisan, bin dört yüz elli üç. Haliç'in ağzına koca bir zincir gerilmiş. Osmanlı donanması haftalardır bu zinciri aşamıyor."},
+  {"id": "02", "who": "ZAGANOS", "voice": "tr-TR-AhmetNeural", "rate": "+4%", "pitch": "-16Hz", "text": "Hünkârım, zincir kırılmıyor! Gemilerimiz Haliç'e giremedikçe, surların o yakası rahat."},
+  {"id": "03", "who": "HALIL", "voice": "tr-TR-AhmetNeural", "rate": "-16%", "pitch": "-9Hz", "text": "Belki de vakit tamamdır, Hünkârım. Kayserle anlaşmak, bu kuşatmayı uzatmaktan evlâdır."},
+  {"id": "04", "who": "MEHMED", "voice": "tr-TR-AhmetNeural", "rate": "-10%", "pitch": "-4Hz", "text": "Denizden giremiyorsak... karadan gideriz."},
+  {"id": "05", "who": "ZAGANOS", "voice": "tr-TR-AhmetNeural", "rate": "+6%", "pitch": "-16Hz", "text": "Karadan mı? Gemileri mi?"},
+  {"id": "06", "who": "MEHMED", "voice": "tr-TR-AhmetNeural", "rate": "-8%", "pitch": "-4Hz", "text": "Kızaklar döşensin, yağlansın. Sabaha kadar gemilerim Haliç'te olacak."},
+  {"id": "07", "who": "KEREM", "voice": "tr-TR-AhmetNeural", "rate": "-6%", "pitch": "+0Hz", "text": "Ve o gece, imkânsız görünen şey yaşandı."},
+  {"id": "08", "who": "DENIZCI", "voice": "tr-TR-AhmetNeural", "rate": "+14%", "pitch": "+12Hz", "text": "Çekin yiğitler! Yelkenler açık, kürekler havada! Karada yüzüyoruz!"},
+  {"id": "09", "who": "NOBETCI", "voice": "en-US-BrianMultilingualNeural", "rate": "+6%", "pitch": "+0Hz", "text": "Meryem Ana aşkına... gemiler... dağdan iniyor!"},
+  {"id": "10", "who": "KONSTANTIN", "voice": "de-DE-FlorianMultilingualNeural", "rate": "-12%", "pitch": "-4Hz", "text": "Artık Haliç de bizim değil. Tanrı bu şehre acısın."},
+  {"id": "11", "who": "KEREM", "voice": "tr-TR-AhmetNeural", "rate": "-6%", "pitch": "+0Hz", "text": "Bir gecede yetmişe yakın gemi karadan Haliç'e indi. Ama bu, daha başlangıçtı."}
+]
