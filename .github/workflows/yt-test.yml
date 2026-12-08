@@ -1,0 +1,16 @@
+name: yt-test
+on:
+  push:
+    branches: [videolar]
+    paths: ['.github/workflows/yt-test.yml']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: pip install -q yt-dlp
+      - name: Resmi kanal listesi
+        run: yt-dlp --flat-playlist --playlist-end 3 --print "%(id)s | %(title)s" "https://www.youtube.com/@BaykarTech/videos" || true
+      - name: Indirme denemesi
+        run: |
+          ID=$(yt-dlp --flat-playlist --playlist-end 1 --print "%(id)s" "https://www.youtube.com/@BaykarTech/shorts" || true)
+          yt-dlp -f "best[height<=720]" -o "v.%(ext)s" "https://www.youtube.com/watch?v=$ID" && ls -la v.* || echo "INDIRME BASARISIZ"
